@@ -7,14 +7,14 @@
 
 <table width="100%">
   <tr>
-    <td width="75%" valign="top">
+    <td width="85%" valign="top">
       <b>🎓 Fourth-year B.E. student in Artificial Intelligence & Data Science.<br/>
       <b>💻 Passionate about Python, Machine Learning, and Software Development.<br/>
       <b>🤖 Exploring Generative AI, LLMs, and Intelligent Applications.<br/>
       <b>🚀 Building innovative projects using AI & Data Science.<br/>
       <b>🎯 Aspiring AI & Data Science Engineer.</b>
     </td>
-    <td width="25%" align="center" valign="middle">
+    <td width="15%" align="center" valign="middle">
       <img src="https://media1.tenor.com/m/6vnIWuhmNIwAAAAC/batman.gif" width="160" alt="Batman animation"/>
     </td>
   </tr>
