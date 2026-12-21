@@ -1,15 +1,17 @@
+---
 # 👋 Hi, I'm Gaurav Patil
 **AI & Data Science Engineer | Python Developer | Machine Learning Enthusiast**
 
 ---
 
 ## 👨‍💻 About Me
+
 <table> <tr> <td width="65%" valign="middle">
-🎓 Third-year AI & Data Science Engineering student.
-💻 Passionate about Python, AI, Machine Learning, and building innovative solutions.
-🤖 Exploring Generative AI, Data Science, and intelligent applications.
-🚀 Always learning, experimenting, and turning ideas into real-world projects.
-🎯 Aspiring AI & Data Science Engineer.
+  🎓 Third-year AI & Data Science Engineering student.
+  💻 Passionate about Python, AI, Machine Learning, and building innovative solutions.
+  🤖 Exploring Generative AI, Data Science, and intelligent applications.
+  🚀 Always learning, experimenting, and turning ideas into real-world projects.
+  🎯 Aspiring AI & Data Science Engineer.
 
 </td>
 <td width="35%" align="center" valign="middle">
@@ -26,25 +28,39 @@ THE DARK KNIGHT 🦇
 
 ⚡ Fun Fact
 
-🦇 Like Batman, I believe every problem has a solution — sometimes it just takes a little debugging, creativity, and a lot of determination!
+🦇 Like Batman, I believe every problem has a solution — sometimes it just takes a little debugging and a lot of determination!
 
 ---
 
 ## 🌐 Connect with me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/gauravpatil27/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gaurav27206@gmail.com)
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/gauravpatil27/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:gaurav27206@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/gaurav-patil2702">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-<p align="right">
+<p align="left">
   <img src="https://komarev.com/ghpvc/?username=gaurav-patil2702&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
 </p>
 
 ---
 
 # 🛠️ Languages and Technologies
+
 Programming Languages
 
-<p> <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js" /> </p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,php" />
+</p>
 
 Web Development
 
@@ -52,37 +68,37 @@ Web Development
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,tailwind" />
 </p>
 
+Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs,express,php" />
+</p>
+
 Database & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,oracle,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,git,github,vscode" />
 </p>
 
 AI & Data Science
 
-Machine Learning
-Data Analysis and Visualization
-Pandas, NumPy, Matplotlib, Scikit-learn
-Generative AI and LLMs
-Streamlit
+• Machine Learning
+• Data Analysis and Visualization
+• Pandas, NumPy, Matplotlib, Scikit-learn
+• Generative AI and LLMs
+• Streamlit
 
 ---
 
 🚀 Featured Projects
 
 1. TripMind AI – Multi-Agent Travel Planner
-
-An AI-powered travel planning application using multiple specialized agents to generate personalized travel itineraries.
-
-Technology: Python, AI, OpenAI, MongoDB, JWT, Open-Meteo API.
-
-View Project
+   An AI-powered travel planning application using multiple specialized agents to generate personalized travel itineraries.
+   Technology: Python, AI, OpenAI, MongoDB, JWT, Open-Meteo API.
 
 2. PharmEasy Website
-
-An online pharmacy website developed to provide a user-friendly medicine shopping experience.
-
-Technology: PHP, MySQL, HTML, CSS, JavaScript.
+   An online pharmacy website developed to provide a user-friendly medicine shopping experience.
+   Technology: PHP, MySQL, HTML, CSS, JavaScript.
 
 ---
 
@@ -97,13 +113,6 @@ Technology: PHP, MySQL, HTML, CSS, JavaScript.
 <img src="https://streak-stats.demolab.com?user=gaurav-patil2702&theme=tokyonight&hide_border=true" />
 </p>
 
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=gaurav-patil2702&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
 ---
 
 ## Contribution 
