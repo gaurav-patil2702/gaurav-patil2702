@@ -3,26 +3,21 @@
 
 ---
 
-## 👨‍💻 About Me
+### 👨‍💻 About Me
 
-<table width="100%">
-<tr>
-<td width="80%" valign="middle">
-
-<p>🎓 Fourth-year B.E. student in Artificial Intelligence & Data Science.</p>
-<p>💻 Passionate about Python, Machine Learning, and Software Development.</p>
-<p>🤖 Exploring Generative AI, LLMs, and Intelligent Applications.</p>
-<p>🚀 Building innovative projects using AI & Data Science.</p>
-
-</td>
-<td width="20%" align="center" valign="middle">
-
-<img src="https://media1.tenor.com/m/6vnIWuhmNIwAAAAC/batman.gif" width="160" alt="Batman animation"/>
-
-🦇
-
-</td>
-</tr>
+<table border="0" width="100%">
+  <tr>
+    <td width="60%" valign="top">
+      <p>🎓 Fourth-year B.E. student in Artificial Intelligence & Data Science.</p>
+      <p>💻 Passionate about Python, Machine Learning, and Software Development.</p>
+      <p>🤖 Exploring Generative AI, LLMs, and Intelligent Applications.</p>
+      <p>🚀 Building innovative projects using AI & Data Science.</p>
+    </td>
+    <td width="20%" align="center" valign="middle">
+      <img src="https://media1.tenor.com/m/6vnIWuhmNIwAAAAC/batman.gif" width="160" alt="Batman animation"/>
+      🦇
+    </td>
+  </tr>
 </table>
 
 ---
