@@ -9,10 +9,10 @@
 <tr>
 <td width="65%" valign="middle">
 
-🎓 Fourth-year B.E. student in Artificial Intelligence & Data Science.
-💻 Passionate about Python, Machine Learning, and Software Development.
-🤖 Exploring Generative AI, LLMs, and Intelligent Applications.
-🚀 Building innovative projects using AI & Data Science.
+<p>🎓 Fourth-year B.E. student in Artificial Intelligence & Data Science.</p>
+<p>💻 Passionate about Python, Machine Learning, and Software Development.</p>
+<p>🤖 Exploring Generative AI, LLMs, and Intelligent Applications.</p>
+<p>🚀 Building innovative projects using AI & Data Science.</p>
 
 </td>
 <td width="35%" align="center" valign="middle">
@@ -36,10 +36,10 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gauravpatil27/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:gaurav27206@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
 
