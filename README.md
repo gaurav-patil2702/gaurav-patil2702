@@ -1,4 +1,3 @@
----
 # 👋 Hi, I'm Gaurav Patil
 **AI & Data Science Engineer | Python Developer | Machine Learning Enthusiast**
 
@@ -6,17 +5,26 @@
 
 ## 👨‍💻 About Me
 
-<table> <tr> <td width="65%" valign="middle">
-  🎓 Third-year AI & Data Science Engineering student.
-  💻 Passionate about Python, AI, Machine Learning, and building innovative solutions.
-  🤖 Exploring Generative AI, Data Science, and intelligent applications.
-  🚀 Always learning, experimenting, and turning ideas into real-world projects.
-  🎯 Aspiring AI & Data Science Engineer.
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+🎓 Third-year B.E. student pursuing Artificial Intelligence & Data Science.
+
+💻 Passionate about Python, Artificial Intelligence & Machine Learning.
+
+🤖 Exploring Generative AI, Large Language Models & Data Science.
+
+📊 Interested in Data Analytics, Predictive Modelling & Visualization.
+
+🚀 Building innovative projects to solve real-world problems.
+
+🎯 Aspiring to become an AI & Data Science Engineer.
 
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="https://media.tenor.com/placeholder.gif" width="160" alt="Batman animation"/>
+<img src="YOUR_BATMAN_GIF_URL" width="160" alt="Batman animation"/>
 
 THE DARK KNIGHT 🦇
 
@@ -26,13 +34,12 @@ THE DARK KNIGHT 🦇
 
 ---
 
-⚡ Fun Fact
+## ⚡ Fun Fact
 
 🦇 Like Batman, I believe every problem has a solution — sometimes it just takes a little debugging and a lot of determination!
-
 ---
 
-## 🌐 Connect with me:
+## 🌐 Connect with me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gauravpatil27/" target="_blank">
@@ -82,23 +89,25 @@ Database & Tools
 
 AI & Data Science
 
-• Machine Learning
-• Data Analysis and Visualization
-• Pandas, NumPy, Matplotlib, Scikit-learn
-• Generative AI and LLMs
-• Streamlit
+- Machine Learning
+- Data Analysis and Visualization
+- Pandas, NumPy, Matplotlib, Scikit-learn
+- Generative AI and LLMs
+- Streamlit
 
 ---
 
-🚀 Featured Projects
+## 🚀 Featured Projects
 
-1. TripMind AI – Multi-Agent Travel Planner
-   An AI-powered travel planning application using multiple specialized agents to generate personalized travel itineraries.
-   Technology: Python, AI, OpenAI, MongoDB, JWT, Open-Meteo API.
+### 1. TripMind AI – Multi-Agent Travel Planner
 
-2. PharmEasy Website
-   An online pharmacy website developed to provide a user-friendly medicine shopping experience.
-   Technology: PHP, MySQL, HTML, CSS, JavaScript.
+An AI-powered travel planning application using multiple specialized agents to generate personalized travel itineraries.
+- **Technologies:** Python, OpenAI, MongoDB, JWT, Open-Meteo API.
+
+### 2. PharmEasy Website
+
+An online pharmacy website developed to provide a user-friendly medicine shopping experience.
+- **Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
 
 ---
 
@@ -135,6 +144,4 @@ AI & Data Science
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
 ---
-
