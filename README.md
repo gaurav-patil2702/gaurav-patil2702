@@ -5,16 +5,19 @@
 
 ### 👨‍💻 About Me
 
-<table border="0" width="100%">
+
+<table width="100%" align="center">
   <tr>
-    <td width="80%" valign="top">
+    <td width="75%" valign="top">
       <p>🎓 Fourth-year B.E. student in Artificial Intelligence & Data Science.</p>
       <p>💻 Passionate about Python, Machine Learning, and Software Development.</p>
       <p>🤖 Exploring Generative AI, LLMs, and Intelligent Applications.</p>
       <p>🚀 Building innovative projects using AI & Data Science.</p>
+      <p>🎯 Aspiring AI & Data Science Engineer.</p>
     </td>
-    <td width="20%" align="center" valign="middle">
+    <td width="25%" align="center" valign="middle">
       <img src="https://media1.tenor.com/m/6vnIWuhmNIwAAAAC/batman.gif" width="160" alt="Batman animation"/>
+      <br/>
       🦇
     </td>
   </tr>
