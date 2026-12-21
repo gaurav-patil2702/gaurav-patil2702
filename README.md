@@ -7,7 +7,7 @@
 
 <table border="0" width="100%">
   <tr>
-    <td width="60%" valign="top">
+    <td width="80%" valign="top">
       <p>🎓 Fourth-year B.E. student in Artificial Intelligence & Data Science.</p>
       <p>💻 Passionate about Python, Machine Learning, and Software Development.</p>
       <p>🤖 Exploring Generative AI, LLMs, and Intelligent Applications.</p>
