@@ -9,10 +9,10 @@
 <tr>
 <td width="65%" valign="middle">
 
-- 🎓 Fourth-year B.E. student in Artificial Intelligence & Data Science.
-- 💻 Passionate about Python, Machine Learning, and Software Development.
-- 🤖 Exploring Generative AI, LLMs, and Intelligent Applications.
-- 🚀 Building innovative projects using AI & Data Science.
+🎓 Fourth-year B.E. student in Artificial Intelligence & Data Science.
+💻 Passionate about Python, Machine Learning, and Software Development.
+🤖 Exploring Generative AI, LLMs, and Intelligent Applications.
+🚀 Building innovative projects using AI & Data Science.
 
 </td>
 <td width="35%" align="center" valign="middle">
