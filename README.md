@@ -113,21 +113,11 @@ An online pharmacy website developed to provide a user-friendly medicine shoppin
 
 ---
 
-## Contribution 
+## 👾 Contribution 
 
-<h2 align="center">👾 Space Invaders – Contribution Game</h2>
+<h2>🚀 My GitHub Space Shooter</h2>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/gaurav-patil2702/gaurav-patil2702/output/commit-invaders-dark.svg">
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/gaurav-patil2702/gaurav-patil2702/output/commit-invaders.svg">
-    <img alt="Space Invaders Contribution Game"
-      src="https://raw.githubusercontent.com/gaurav-patil2702/gaurav-patil2702/output/commit-invaders.svg"
-      width="100%">
-  </picture>
-</p>
+<img src="./game.gif" width="100%" alt="GitHub Space Shooter Game"/>
 
 ---
 
