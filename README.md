@@ -20,8 +20,8 @@
     </td>
   </tr>
 </table>
----
 
+---
 ## ⚡ Fun Fact
 
 🦇 Like Batman, I believe every problem has a solution — sometimes it just takes a little debugging and a lot of determination!
