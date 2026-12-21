@@ -7,15 +7,15 @@
 
 <table width="100%">
   <tr>
-    <td width="85%" valign="top">
+    <td width="65%" valign="top">
       <p>🎓 Fourth-year B.E. student in Artificial Intelligence & Data Science.</p>
       <p>💻 Passionate about Python, Machine Learning, and Software Development.</p>
       <p>🤖 Exploring Generative AI, LLMs, and Intelligent Applications.</p>
       <p>🚀 Building innovative projects using AI & Data Science.</p>
       <p>🎯 Aspiring AI & Data Science Engineer.</p>
     </td>
-    <td width="15%" align="center" valign="middle">
-      <img src="https://media3.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y2R5dGZnNHdiaW55ZDRiMDVsYWZwNDZ6bW55NDNldmloZWNuNWg0bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6MBNelzCrD7Ne/200.webp" width="250" alt="Batman animation"/>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://media3.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y2R5dGZnNHdiaW55ZDRiMDVsYWZwNDZ6bW55NDNldmloZWNuNWg0bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6MBNelzCrD7Ne/200.webp" width="300" alt="Batman animation"/>
             🦇
     </td>
   </tr>
