@@ -6,7 +6,7 @@
 ### 👨‍💻 About Me
 
 
-<table width="100%" align="center">
+<table width="100%">
   <tr>
     <td width="75%" valign="top">
       <p>🎓 Fourth-year B.E. student in Artificial Intelligence & Data Science.</p>
@@ -15,7 +15,7 @@
       <p>🚀 Building innovative projects using AI & Data Science.</p>
       <p>🎯 Aspiring AI & Data Science Engineer.</p>
     </td>
-    <td width="25%" align="center" valign="middle">
+    <td width="25%" valign="middle">
       <img src="https://media1.tenor.com/m/6vnIWuhmNIwAAAAC/batman.gif" width="160" alt="Batman animation"/>
       <br/>
       🦇
