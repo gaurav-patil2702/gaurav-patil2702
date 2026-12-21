@@ -15,7 +15,7 @@
       <p>🎯 Aspiring AI & Data Science Engineer.</p>
     </td>
     <td width="15%" align="center" valign="middle">
-      <img src="https://media3.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y2R5dGZnNHdiaW55ZDRiMDVsYWZwNDZ6bW55NDNldmloZWNuNWg0bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6MBNelzCrD7Ne/200.webp" width="160" alt="Batman animation"/>
+      <img src="https://media3.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y2R5dGZnNHdiaW55ZDRiMDVsYWZwNDZ6bW55NDNldmloZWNuNWg0bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6MBNelzCrD7Ne/200.webp" width="250" alt="Batman animation"/>
             🦇
     </td>
   </tr>
