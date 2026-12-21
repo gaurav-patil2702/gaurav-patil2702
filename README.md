@@ -9,22 +9,15 @@
 <tr>
 <td width="65%" valign="middle">
 
-🎓 Third-year B.E. student pursuing Artificial Intelligence & Data Science.
-
-💻 Passionate about Python, Artificial Intelligence & Machine Learning.
-
-🤖 Exploring Generative AI, Large Language Models & Data Science.
-
-📊 Interested in Data Analytics, Predictive Modelling & Visualization.
-
-🚀 Building innovative projects to solve real-world problems.
-
-🎯 Aspiring to become an AI & Data Science Engineer.
+🎓 Fourth-year B.E. student in Artificial Intelligence & Data Science.
+💻 Passionate about Python, Machine Learning, and Software Development.
+🤖 Exploring Generative AI, LLMs, and Intelligent Applications.
+🚀 Building innovative projects using AI & Data Science.
 
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="YOUR_BATMAN_GIF_URL" width="160" alt="Batman animation"/>
+<img src="https://media1.tenor.com/m/6vnIWuhmNIwAAAAC/batman.gif" width="160" alt="Batman animation"/>
 
 THE DARK KNIGHT 🦇
 
@@ -42,26 +35,18 @@ THE DARK KNIGHT 🦇
 ## 🌐 Connect with me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gauravpatil27/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/gauravpatil27/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
   <a href="mailto:gaurav27206@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <a href="https://github.com/gaurav-patil2702">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=gaurav-patil2702&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
 </p>
 
 ---
 
 # 🛠️ Languages and Technologies
+
 
 Programming Languages
 
@@ -97,7 +82,16 @@ AI & Data Science
 
 ---
 
+
+## 👀 Profile Views
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=gaurav-patil2702&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
+</p>
+
+---
+
 ## 🚀 Featured Projects
+
 
 ### 1. TripMind AI – Multi-Agent Travel Planner
 
