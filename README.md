@@ -5,23 +5,21 @@
 
 ### 👨‍💻 About Me
 
-<table border="0" width="100%">
+<table width="100%">
   <tr>
-    <td width="60%" valign="top">
-      <b>🎓 Education:</b> Pursuing B.Tech in Computer Science at Pune, India.<br/><br/>
-      <b>💡 Passion:</b> Building clean, minimal, and impactful digital experiences.<br/><br/>
-      <b>💼 Community:</b> Actively involved in technical clubs and college-level event management.<br/><br/>
-      <b>🎯 Focus:</b> Solving real-world problems through beautifully written code.<br/>
+    <td width="85%" valign="top">
+      <p>🎓 Fourth-year B.E. student in Artificial Intelligence & Data Science.</p>
+      <p>💻 Passionate about Python, Machine Learning, and Software Development.</p>
+      <p>🤖 Exploring Generative AI, LLMs, and Intelligent Applications.</p>
+      <p>🚀 Building innovative projects using AI & Data Science.</p>
+      <p>🎯 Aspiring AI & Data Science Engineer.</p>
     </td>
-    <td width="40%" align="center" valign="middle">
-      <!-- Cool Spiderman GIF -->
-      <img src="https://media1.giphy.com/media/xTiTnHvXHHxOTcdmxO/giphy.gif" width="250" style="border-radius: 12px; border: 2px solid #b3001b;" alt="Spider-Man swinging" />
+    <td width="15%" align="center" valign="middle">
+      <img src="https://media3.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y2R5dGZnNHdiaW55ZDRiMDVsYWZwNDZ6bW55NDNldmloZWNuNWg0bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6MBNelzCrD7Ne/200.webp" width="160" alt="Batman animation"/>
+            🦇
     </td>
   </tr>
 </table>
-
----
-
 ---
 
 ## ⚡ Fun Fact
