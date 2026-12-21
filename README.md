@@ -5,20 +5,22 @@
 
 ### 👨‍💻 About Me
 
-<table width="100%">
+<table border="0" width="100%">
   <tr>
-    <td width="85%" valign="top">
-      <b>🎓 Fourth-year B.E. student in Artificial Intelligence & Data Science.<br/>
-      <b>💻 Passionate about Python, Machine Learning, and Software Development.<br/>
-      <b>🤖 Exploring Generative AI, LLMs, and Intelligent Applications.<br/>
-      <b>🚀 Building innovative projects using AI & Data Science.<br/>
-      <b>🎯 Aspiring AI & Data Science Engineer.</b>
+    <td width="60%" valign="top">
+      <b>🎓 Education:</b> Pursuing B.Tech in Computer Science at Pune, India.<br/><br/>
+      <b>💡 Passion:</b> Building clean, minimal, and impactful digital experiences.<br/><br/>
+      <b>💼 Community:</b> Actively involved in technical clubs and college-level event management.<br/><br/>
+      <b>🎯 Focus:</b> Solving real-world problems through beautifully written code.<br/>
     </td>
-    <td width="15%" align="center" valign="middle">
-      <img src="https://media1.tenor.com/m/6vnIWuhmNIwAAAAC/batman.gif" width="160" alt="Batman animation"/>
+    <td width="40%" align="center" valign="middle">
+      <!-- Cool Spiderman GIF -->
+      <img src="https://media1.giphy.com/media/xTiTnHvXHHxOTcdmxO/giphy.gif" width="250" style="border-radius: 12px; border: 2px solid #b3001b;" alt="Spider-Man swinging" />
     </td>
   </tr>
 </table>
+
+---
 
 ---
 
