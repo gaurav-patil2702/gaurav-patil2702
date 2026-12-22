@@ -115,8 +115,6 @@ An online pharmacy website developed to provide a user-friendly medicine shoppin
 
 ## 👾 Contribution 
 
-<h2>🚀 My GitHub Space Shooter</h2>
-
 <img src="./game.gif" width="100%" alt="GitHub Space Shooter Game"/>
 
 ---
